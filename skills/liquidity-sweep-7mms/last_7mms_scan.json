@@ -1,0 +1,64 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_htf_bias": "NEUTRAL",
+    "2_liquidity_pools": {
+      "pdh": 4061.09,
+      "pdl": 3969.1,
+      "swing_high": 4012.2,
+      "swing_low": 4002.31,
+      "buy_side_liquidity_BSL": [
+        4061.09,
+        4021.8266666666664,
+        4013.883333333333,
+        4012.2
+      ],
+      "sell_side_liquidity_SSL": [
+        3969.1,
+        4002.31,
+        4010.3233333333333
+      ]
+    },
+    "3_sweep": {
+      "side": "SSL",
+      "trade_direction": "BUY",
+      "level": 4010.3233333333333,
+      "extreme": 4007.09,
+      "bar_iloc": 486,
+      "quality": 1.0,
+      "close": 4010.36,
+      "bar_iloc_from_end": 13
+    },
+    "4_displacement": {
+      "index": 493,
+      "origin_low": 4002.42,
+      "origin_high": 4005.55,
+      "body": 2.72
+    },
+    "5_choch": null,
+    "6_poi": null,
+    "7_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "liquidity_type": "NONE",
+  "swept_level": 0.0,
+  "sweep_extreme": 0.0,
+  "poi_type": "NONE",
+  "poi_zone": [
+    0.0,
+    0.0
+  ],
+  "htf_bias": "NEUTRAL",
+  "confidence": 30.0,
+  "reasoning": "No CHoCH/MSS after sweep \u2014 wait for body-close structure flip.",
+  "source": "liquidity_sweep_7mms",
+  "video": "https://www.youtube.com/shorts/c4pwJ33eCMw",
+  "analysis_time_utc": "2026-07-17 20:59 UTC",
+  "symbol": "XAUUSD"
+}

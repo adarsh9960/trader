@@ -1,0 +1,56 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "0_video": "https://www.youtube.com/watch?v=zCj2SWbpmOk",
+    "0_rule": "ENTRY ALWAYS ON M1",
+    "1_htf": "M5",
+    "2_htf_bias": "BEARISH",
+    "3_liquidity_pools": {
+      "BSL": [
+        4043.27,
+        4023.72,
+        4020.88,
+        4020.59,
+        4016.14
+      ],
+      "SSL": [
+        3969.1,
+        3992.82,
+        4002.31,
+        4006.52,
+        4007.52
+      ],
+      "pdh": 4043.27,
+      "pdl": 3969.1
+    },
+    "4_sweep": {
+      "side": "BSL",
+      "supports": "SELL",
+      "level": 4015.84,
+      "extreme": 4016.53,
+      "bars_ago": 0,
+      "quality": 0.27,
+      "time": "2026-07-17 22:55:00+00:00"
+    },
+    "5_m1_confirm": null,
+    "6_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "liquidity_side": "NONE",
+  "swept_level": 0.0,
+  "sweep_extreme": 0.0,
+  "m1_trigger": "NONE",
+  "htf_bias": "BEARISH",
+  "confidence": 30.0,
+  "reasoning": "HTF BSL sweep @ 4015.84 OK \u2014 waiting for M1 confirm (rejection / MSS / displacement). Entry ONLY on 1m.",
+  "source": "smc_liquidity_m1_entry",
+  "video": "https://www.youtube.com/watch?v=zCj2SWbpmOk",
+  "analysis_time_utc": "2026-07-17 23:59 UTC",
+  "symbol": "XAUUSD"
+}

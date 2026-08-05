@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM-AI Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>🥇 AURUM-AI <span class="subtitle">AUTONOMOUS TRADING</span></h1>
+            </div>
+            <div class="status-bar">
+                <span id="status-indicator" class="status online"></span>
+                <span id="last-update">Waiting for data...</span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Top Panel: Account & AI Status -->
+            <div class="panel-row">
+                <div class="panel account-panel">
+                    <h2>Account Overview</h2>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="label">Balance</span>
+                            <span class="value" id="acc-balance">$0.00</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="label">Equity</span>
+                            <span class="value" id="acc-equity">$0.00</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="label">Margin Free</span>
+                            <span class="value" id="acc-margin">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel ai-panel">
+                    <h2>GLM-4 AI Analysis</h2>
+                    <div class="ai-status">
+                        <div class="decision-badge" id="ai-decision">HOLD</div>
+                        <div class="confidence">Confidence: <span id="ai-confidence">0%</span></div>
+                    </div>
+                    <p class="reasoning" id="ai-reasoning">Awaiting next analysis cycle...</p>
+                </div>
+            </div>
+
+            <!-- Middle Panel: Active Trades -->
+            <div class="panel full-width">
+                <h2>Active Trades</h2>
+                <div class="table-container">
+                    <table id="active-trades-table">
+                        <thead>
+                            <tr>
+                                <th>Ticket</th>
+                                <th>Type</th>
+                                <th>Lots</th>
+                                <th>Entry</th>
+                                <th>SL</th>
+                                <th>TP1</th>
+                                <th>TP2</th>
+                                <th>TP3</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Dynamic Content -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Bottom Panel: Trade History -->
+            <div class="panel full-width">
+                <h2>Recent History (Last 20)</h2>
+                <div class="table-container">
+                    <table id="history-trades-table">
+                        <thead>
+                            <tr>
+                                <th>Ticket</th>
+                                <th>Type</th>
+                                <th>Entry</th>
+                                <th>Exit</th>
+                                <th>P&L</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Dynamic Content -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Real-Time Backtest Panel -->
+            <div class="panel full-width">
+                <h2>Real-Time Guardeer SMC Backtester (Daily/H4/H1)</h2>
+                <div style="margin-bottom: 20px; display: flex; align-items: center;">
+                    <button id="run-backtest-btn" class="btn" style="background-color: #2e7d32; border-color: #2e7d32;">Run Real-Time Gold Backtest</button>
+                    <span id="backtest-status" style="margin-left: 20px; font-weight: bold; font-size: 14px;"></span>
+                </div>
+                
+                <div id="backtest-results-container" style="display: none; display: flex; gap: 20px; margin-top: 15px;">
+                    <!-- 15 Days Report -->
+                    <div style="flex: 1; border: 1px solid #333; padding: 15px; border-radius: 6px; background-color: #111;">
+                        <h3 style="margin-top: 0; color: #81c784; border-bottom: 1px solid #222; padding-bottom: 8px;">15-Day Performance</h3>
+                        <div style="display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; font-size: 14px;">
+                            <div>Profit/Loss: <span id="bt-15-pnl"></span></div>
+                            <div>Win Rate: <b id="bt-15-winrate"></b></div>
+                            <div>Max Drawdown: <span id="bt-15-dd"></span></div>
+                            <div>Total Trades: <b id="bt-15-trades"></b></div>
+                        </div>
+                    </div>
+                    
+                    <!-- 30 Days Report -->
+                    <div style="flex: 1; border: 1px solid #333; padding: 15px; border-radius: 6px; background-color: #111;">
+                        <h3 style="margin-top: 0; color: #81c784; border-bottom: 1px solid #222; padding-bottom: 8px;">30-Day Performance</h3>
+                        <div style="display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; font-size: 14px;">
+                            <div>Profit/Loss: <span id="bt-30-pnl"></span></div>
+                            <div>Win Rate: <b id="bt-30-winrate"></b></div>
+                            <div>Max Drawdown: <span id="bt-30-dd"></span></div>
+                            <div>Total Trades: <b id="bt-30-trades"></b></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Panel -->
+            <div class="panel full-width">
+                <h2>System Settings</h2>
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label>MT5 Account ID</label>
+                        <input type="text" id="set-login" placeholder="Account ID">
+                    </div>
+                    <div class="form-group">
+                        <label>MT5 Password</label>
+                        <input type="password" id="set-password" placeholder="Password">
+                    </div>
+                    <div class="form-group">
+                        <label>MT5 Server</label>
+                        <input type="text" id="set-server" placeholder="Server Name">
+                    </div>
+                    <div class="form-group">
+                        <label>MT5 Path (Optional)</label>
+                        <input type="text" id="set-path" placeholder="C:/Program Files/.../terminal64.exe">
+                    </div>
+                    <button id="save-settings" class="btn">Save & Update System</button>
+                    <span id="save-status"></span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function updateDashboard() {
+            $.getJSON('/api/data', function(data) {
+                const cache = data.cache;
+                
+                // Config pre-fill if empty
+                if (!$('#set-login').val() && data.config) {
+                    $('#set-login').val(data.config.mt5_login);
+                    $('#set-server').val(data.config.mt5_server);
+                }
+                
+                // Account
+                if (cache.account) {
+                    $('#acc-balance').text('$' + cache.account.balance.toFixed(2));
+                    $('#acc-equity').text('$' + cache.account.equity.toFixed(2));
+                    $('#acc-margin').text('$' + cache.account.free_margin.toFixed(2));
+                }
+
+                // AI Decision
+                if (cache.decision) {
+                    let d = cache.decision.decision || "HOLD";
+                    $('#ai-decision').text(d);
+                    $('#ai-decision').removeClass('buy sell hold').addClass(d.toLowerCase());
+                    
+                    if(cache.decision.confidence) {
+                        $('#ai-confidence').text(cache.decision.confidence.score + '%');
+                    } else {
+                        $('#ai-confidence').text('N/A');
+                    }
+                    $('#ai-reasoning').text(cache.decision.reasoning_summary || "No reasoning provided.");
+                }
+
+                // Time
+                if (cache.last_update) {
+                    let d = new Date(cache.last_update * 1000);
+                    $('#last-update').text('Last Update: ' + d.toLocaleTimeString());
+                }
+
+                // Active Trades
+                let activeHtml = '';
+                if(data.active_trades.length === 0) {
+                    activeHtml = '<tr><td colspan="8" class="text-center">No active trades</td></tr>';
+                } else {
+                    data.active_trades.forEach(t => {
+                        let typeClass = t.direction === 'BUY' ? 'text-buy' : 'text-sell';
+                        activeHtml += `<tr>
+                            <td>${t.ticket}</td>
+                            <td class="${typeClass}"><b>${t.direction}</b></td>
+                            <td>${t.lots}</td>
+                            <td>${t.entry}</td>
+                            <td>${t.sl}</td>
+                            <td>${t.tp1 || '-'}</td>
+                            <td>${t.tp2 || '-'}</td>
+                            <td>${t.tp3 || '-'}</td>
+                        </tr>`;
+                    });
+                }
+                $('#active-trades-table tbody').html(activeHtml);
+
+                // History
+                let histHtml = '';
+                if(data.history.length === 0) {
+                    histHtml = '<tr><td colspan="5" class="text-center">No recent history</td></tr>';
+                } else {
+                    data.history.forEach(t => {
+                        let typeClass = t.direction === 'BUY' ? 'text-buy' : 'text-sell';
+                        let pnl = t.pnl || 0;
+                        let pnlClass = pnl > 0 ? 'text-buy' : (pnl < 0 ? 'text-sell' : '');
+                        histHtml += `<tr>
+                            <td>${t.ticket}</td>
+                            <td class="${typeClass}"><b>${t.direction}</b></td>
+                            <td>${t.entry}</td>
+                            <td>${t.exit || '-'}</td>
+                            <td class="${pnlClass}">${pnl > 0 ? '+' : ''}${pnl.toFixed(2)}</td>
+                        </tr>`;
+                    });
+                }
+                $('#history-trades-table tbody').html(histHtml);
+            });
+        }
+
+        $('#save-settings').click(function() {
+            const payload = {
+                login: $('#set-login').val(),
+                password: $('#set-password').val(),
+                server: $('#set-server').val(),
+                path: $('#set-path').val()
+            };
+            
+            if(!payload.password) {
+                alert("Password is required to save settings.");
+                return;
+            }
+
+            $('#save-status').text('Saving...');
+            $.ajax({
+                url: '/api/config',
+                type: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify(payload),
+                success: function(response) {
+                    $('#save-status').text('Saved! Restart system to apply fully.').css('color', 'var(--buy)');
+                },
+                error: function() {
+                    $('#save-status').text('Error saving settings.').css('color', 'var(--sell)');
+                }
+            });
+        });
+
+        $('#run-backtest-btn').click(function() {
+            $('#backtest-status').text('Running Guardeer SMC Gold backtest... (this takes ~5 seconds)').css('color', '#ffb74d');
+            $('#backtest-results-container').css('display', 'none');
+            
+            $.getJSON('/api/backtest', function(response) {
+                if (response.success) {
+                    $('#backtest-status').text('Backtest Completed Successfully!').css('color', '#81c784');
+                    
+                    // Populate 15 Days
+                    let r15 = response.report_15;
+                    let pnl15 = r15.total_pnl || 0;
+                    let pnl15Class = pnl15 >= 0 ? 'text-buy' : 'text-sell';
+                    $('#bt-15-pnl').html(`<b class="${pnl15Class}">$${pnl15.toFixed(2)} (${r15.total_pnl_pct.toFixed(2)}%)</b>`);
+                    $('#bt-15-winrate').text(r15.win_rate.toFixed(1) + '%');
+                    $('#bt-15-dd').text('$' + r15.max_overall_dd_usd.toFixed(2) + ' (' + r15.max_overall_dd_pct.toFixed(2) + '%)');
+                    $('#bt-15-trades').text(r15.total_trades);
+                    
+                    // Populate 30 Days
+                    let r30 = response.report_30;
+                    let pnl30 = r30.total_pnl || 0;
+                    let pnl30Class = pnl30 >= 0 ? 'text-buy' : 'text-sell';
+                    $('#bt-30-pnl').html(`<b class="${pnl30Class}">$${pnl30.toFixed(2)} (${r30.total_pnl_pct.toFixed(2)}%)</b>`);
+                    $('#bt-30-winrate').text(r30.win_rate.toFixed(1) + '%');
+                    $('#bt-30-dd').text('$' + r30.max_overall_dd_usd.toFixed(2) + ' (' + r30.max_overall_dd_pct.toFixed(2) + '%)');
+                    $('#bt-30-trades').text(r30.total_trades);
+                    
+                    $('#backtest-results-container').css('display', 'flex');
+                } else {
+                    $('#backtest-status').text('Backtest Failed: ' + response.error).css('color', '#e57373');
+                }
+            }).fail(function() {
+                $('#backtest-status').text('Server Error running backtest.').css('color', '#e57373');
+            });
+        });
+
+        // Fetch immediately, then every 30 seconds
+        updateDashboard();
+        setInterval(updateDashboard, 30000);
+    </script>
+</body>
+</html>

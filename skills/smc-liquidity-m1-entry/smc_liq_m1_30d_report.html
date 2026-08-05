@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"/><title>Guardeer SMC Liquidity A+ · 30D</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#0f1419;color:#e7ecf1;margin:24px}
+h1{color:#f0c040;margin-bottom:4px}
+.sub{color:#8b9bab;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:16px 0}
+.card{background:#1a2332;border:1px solid #2a3544;border-radius:10px;padding:14px}
+.card .k{font-size:11px;color:#8b9bab;text-transform:uppercase}
+.card .v{font-size:22px;font-weight:700;margin-top:4px}
+.pos{color:#3dd68c}.neg{color:#f07178}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:16px}
+th,td{border-bottom:1px solid #2a3544;padding:6px 8px;text-align:left}
+th{background:#1a2332;position:sticky;top:0}
+tr.win td.pnl{color:#3dd68c} tr.loss td.pnl{color:#f07178}
+.note{background:#1a2332;border-left:3px solid #f0c040;padding:12px 16px;margin:16px 0;font-size:13px}
+a{color:#6cb6ff}
+</style></head><body>
+<h1>Guardeer SMC Liquidity · A+ · 30D Backtest</h1>
+<div class="sub">
+  Video: <a href="https://www.youtube.com/watch?v=0zmD8iYhvpc" target="_blank">https://www.youtube.com/watch?v=0zmD8iYhvpc</a><br/>
+  2026-04-20 01:00:00+00:00 → 2026-07-17 22:55:00+00:00 · XAUUSD ·
+  PV $100.0/lot/$1 · Trailing SL + Trailing TP
+</div>
+<div class="cards">
+  <div class="card"><div class="k">Start</div><div class="v">$50.00</div></div>
+  <div class="card"><div class="k">End</div><div class="v pos">$107.30</div></div>
+  <div class="card"><div class="k">Net P&amp;L</div><div class="v pos">+57.30 (+114.6%)</div></div>
+  <div class="card"><div class="k">Total Profit</div><div class="v pos">+$105.83</div></div>
+  <div class="card"><div class="k">Total Loss</div><div class="v neg">$48.53</div></div>
+  <div class="card"><div class="k">Profit Factor</div><div class="v">2.18</div></div>
+  <div class="card"><div class="k">Win Rate</div><div class="v">60.0%</div></div>
+  <div class="card"><div class="k">Trades</div><div class="v">5 (W3/L2)</div></div>
+  <div class="card"><div class="k">Signals</div><div class="v">10</div></div>
+  <div class="card"><div class="k">Max DD</div><div class="v neg">62.44% ($63.41)</div></div>
+  <div class="card"><div class="k">TP / TRAIL / TRAIL_TP / SL</div><div class="v">0/0/3/2</div></div>
+  <div class="card"><div class="k">Commission</div><div class="v">$0.20</div></div>
+  <div class="card"><div class="k">Avg Win / Loss</div><div class="v">$35.28 / $-24.27</div></div>
+</div>
+<div class="note">
+  <b>A+ rules:</b> Levels on <b>H1 + H4</b> · Sweep on H1 ·
+  Entry only after <b>structure break OR order block</b> · <b>1 trade/day</b> · conf ≥ 78.0 · H4 align required<br/>
+  <b>By model:</b> ORDER_BLOCK: n=5 W3 $+57.3<br/>
+  <b>Trail SL:</b> +1.2R arm · BE lock +0.3R ·
+  <b>Trail TP:</b> +1.8R → runner
+</div>
+<table>
+<thead><tr>
+<th>#</th><th>Time</th><th>Side</th><th>Liq</th><th>Model</th><th>H4</th>
+<th>Entry</th><th>SL0</th><th>TP0</th><th>RR</th><th>Lots</th>
+<th>Exit</th><th>Why</th><th>Run</th><th>Net</th>
+</tr></thead>
+<tbody>
+<tr class='win'><td>3001</td><td>2026-04-30 19:00:00</td><td>SELL</td><td>BSL</td><td>ORDER_BLOCK</td><td>BEARISH</td><td>4614.43</td><td>4618.92</td><td>4605.45</td><td>2.0</td><td>0.01</td><td>4608.92</td><td>TRAIL_TP</td><td>Y</td><td class='pnl'>+5.47</td></tr>
+<tr class='win'><td>3002</td><td>2026-06-04 19:55:00</td><td>SELL</td><td>BSL</td><td>ORDER_BLOCK</td><td>BEARISH</td><td>4482.85</td><td>4501.15</td><td>4443.41</td><td>2.16</td><td>0.01</td><td>4448.97</td><td>TRAIL_TP</td><td>Y</td><td class='pnl'>+33.84</td></tr>
+<tr class='loss'><td>3003</td><td>2026-06-22 13:35:00</td><td>BUY</td><td>SSL</td><td>ORDER_BLOCK</td><td>BULLISH</td><td>4209.23</td><td>4178.4</td><td>4276.73</td><td>2.19</td><td>0.01</td><td>4178.4</td><td>SL</td><td></td><td class='pnl'>-30.87</td></tr>
+<tr class='loss'><td>3004</td><td>2026-07-13 14:45:00</td><td>BUY</td><td>SSL</td><td>ORDER_BLOCK</td><td>BULLISH</td><td>4062.99</td><td>4045.37</td><td>4098.23</td><td>2.0</td><td>0.01</td><td>4045.37</td><td>SL</td><td></td><td class='pnl'>-17.66</td></tr>
+<tr class='win'><td>3005</td><td>2026-07-14 14:45:00</td><td>BUY</td><td>SSL</td><td>ORDER_BLOCK</td><td>BULLISH</td><td>4028.4</td><td>4014.56</td><td>4056.09</td><td>2.0</td><td>0.01</td><td>4094.95</td><td>TRAIL_TP</td><td>Y</td><td class='pnl'>+66.51</td></tr>
+
+</tbody></table>
+<p class="sub">Generated 2026-07-18T22:39:54.754281+00:00</p>
+</body></html>

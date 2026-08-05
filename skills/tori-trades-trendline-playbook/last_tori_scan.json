@@ -1,0 +1,120 @@
+{
+  "decision": "SELL",
+  "valid": true,
+  "step_status": {
+    "0_playlist": "https://www.youtube.com/playlist?list=PL3NrHhGiBRFpd-BjOWvyoc6Xr2GQ2yKdb",
+    "0_channel": "Tori Trades",
+    "0_rules": {
+      "action_line": "entry (bounce touch or body-close break)",
+      "safety_line": "invalidation / risk (same on bounce; opposing on break)",
+      "min_touches": 3,
+      "min_touch_gap": 6,
+      "min_conf": 80.0,
+      "max_trades_day": 1,
+      "a_plus_only": true
+    },
+    "1_h4_bias": "BEARISH",
+    "2_trendlines": [
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 9,
+        "span_bars": 491,
+        "score": 169.4,
+        "y_at_end": 4024.88
+      },
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 9,
+        "span_bars": 491,
+        "score": 169.4,
+        "y_at_end": 4024.84
+      },
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 9,
+        "span_bars": 487,
+        "score": 169.4,
+        "y_at_end": 4021.94
+      },
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 9,
+        "span_bars": 487,
+        "score": 169.4,
+        "y_at_end": 4021.77
+      },
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 8,
+        "span_bars": 421,
+        "score": 157.7,
+        "y_at_end": 4064.32
+      },
+      {
+        "type": "DESCENDING",
+        "side": "RESISTANCE",
+        "touches": 8,
+        "span_bars": 421,
+        "score": 157.7,
+        "y_at_end": 4062.64
+      }
+    ],
+    "3_setup": {
+      "type": "BOUNCE",
+      "direction": "SELL",
+      "action_touches": 9,
+      "action_span": 491,
+      "meta": {
+        "direction": "SELL",
+        "setup": "BOUNCE",
+        "bar_i": 496,
+        "age": 3,
+        "extreme": 4023.72,
+        "line_y": 4026.78,
+        "action": "DESCENDING_RESISTANCE",
+        "safety": "DESCENDING_RESISTANCE"
+      }
+    },
+    "4_action_safety": {
+      "action_line": "DESCENDING_RESISTANCE",
+      "action_y_end": 4024.88,
+      "safety_line": "DESCENDING_RESISTANCE",
+      "safety_y_end": 4024.88
+    },
+    "5_risk": {
+      "entry": 4015.15,
+      "sl": 4026.17,
+      "tp1": 3959.56,
+      "tp2": 3971.09,
+      "rr": 5.05,
+      "setup": "BOUNCE"
+    },
+    "6_day": {
+      "trades_taken_today": 0,
+      "max": 1
+    }
+  },
+  "entry": 4015.15,
+  "stop_loss": 4026.17,
+  "take_profit_1": 3959.56,
+  "take_profit_2": 3971.09,
+  "risk_reward": 5.05,
+  "direction": "SELL",
+  "setup_type": "BOUNCE",
+  "action_line": "DESCENDING_RESISTANCE",
+  "safety_line": "DESCENDING_RESISTANCE",
+  "touches": 9,
+  "span_bars": 491,
+  "confidence": 96.0,
+  "reasoning": "Tori Trades A+ BOUNCE: Action=DESCENDING_RESISTANCE (9 touches, span=491) \u00b7 Safety=DESCENDING_RESISTANCE \u00b7 SELL @ 4015.15 \u00b7 SL beyond safety \u00b7 RR\u22485.0 \u00b7 conf=96 \u00b7 1 trade/day \u00b7 playlist Learn-To-Trade.",
+  "source": "tori_trades_trendline_playbook",
+  "playlist": "https://www.youtube.com/playlist?list=PL3NrHhGiBRFpd-BjOWvyoc6Xr2GQ2yKdb",
+  "video": "https://www.youtube.com/watch?v=W_zXskvHimM",
+  "analysis_time_utc": "2026-07-18 00:38 UTC",
+  "symbol": "XAUUSD"
+}

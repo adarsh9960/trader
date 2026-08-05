@@ -1,0 +1,82 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "0_rules": {
+      "ob_identification": "H1 + H4 only",
+      "m1_mss_bos_required": false,
+      "entry_split": {
+        "wick_start": 0.33,
+        "wick_mid": 0.33,
+        "m1_confirm": 0.34
+      },
+      "sl_pips": 30.0,
+      "min_rr": 3.0,
+      "sessions": "London + New York",
+      "max_trades_session": 2,
+      "ignore_session": true
+    },
+    "1_session": {
+      "name": "ASIA_OR_OFF",
+      "key": "2026-07-17_ASIA_OR_OFF",
+      "in_kz": false,
+      "trades_taken": 0
+    },
+    "2_bias": {
+      "h4": "BEARISH",
+      "h1": "BULLISH"
+    },
+    "3_order_blocks": null,
+    "4_selected_ob": null,
+    "5_m1_sweep": null,
+    "6_m1_displacement": null,
+    "7_entries": null,
+    "8_risk": null,
+    "9_confluence": null
+  },
+  "entry": 0.0,
+  "entry_wick_start": 0.0,
+  "entry_wick_mid": 0.0,
+  "entry_m1_confirm": 0.0,
+  "split_pct": {
+    "wick_start": 0.33,
+    "wick_mid": 0.33,
+    "m1_confirm": 0.34
+  },
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "take_profit_final": 0.0,
+  "risk_reward": 0.0,
+  "risk_reward_tp2": 0.0,
+  "direction": "NONE",
+  "ob_type": "NONE",
+  "ob_timeframe": "NONE",
+  "ob_zone": [
+    0.0,
+    0.0
+  ],
+  "wick_start": 0.0,
+  "wick_mid": 0.0,
+  "m1_confirm_model": "NONE",
+  "m1_confirmation": "NONE",
+  "liquidity_swept": 0.0,
+  "h4_bias": "BEARISH",
+  "h1_bias": "BULLISH",
+  "session": "ASIA_OR_OFF",
+  "confidence": 28.0,
+  "reasoning": "Choppy/sideways market (H1 ADX=17.0 < 18.0).",
+  "fvg_overlap": false,
+  "source": "gold_htf_ob_m1_execution",
+  "rules": {
+    "ob_tf": "H1+H4 only",
+    "m1_mss_bos": false,
+    "sl_pips": 30.0,
+    "min_rr": 3.0,
+    "max_trades_session": 2,
+    "sessions": "London+NY",
+    "risk_pct": "0.5-1.0"
+  },
+  "analysis_time_utc": "2026-07-19 09:10 UTC",
+  "symbol": "XAUUSD"
+}

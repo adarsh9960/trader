@@ -1,0 +1,111 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_htf_bias_smc": "BULLISH",
+    "2_supply_demand": {
+      "demand_count": 8,
+      "supply_count": 8,
+      "nearest_demand": [
+        {
+          "type": "DEMAND",
+          "low": 3963.94,
+          "high": 3972.28,
+          "index": 522,
+          "strength": 12.44,
+          "fresh": true
+        },
+        {
+          "type": "DEMAND",
+          "low": 3993.1,
+          "high": 3998.96,
+          "index": 538,
+          "strength": 6.59,
+          "fresh": true
+        },
+        {
+          "type": "DEMAND",
+          "low": 3982.18,
+          "high": 3993.85,
+          "index": 524,
+          "strength": 5.57,
+          "fresh": true
+        }
+      ],
+      "nearest_supply": [
+        {
+          "type": "SUPPLY",
+          "low": 4018.1,
+          "high": 4023.72,
+          "index": 556,
+          "strength": 3.46,
+          "fresh": true
+        },
+        {
+          "type": "SUPPLY",
+          "low": 4011.19,
+          "high": 4016.14,
+          "index": 582,
+          "strength": 3.03,
+          "fresh": true
+        },
+        {
+          "type": "SUPPLY",
+          "low": 4011.54,
+          "high": 4016.1,
+          "index": 581,
+          "strength": 3.02,
+          "fresh": true
+        }
+      ]
+    },
+    "3_liquidity": {
+      "pdh": 4065.25,
+      "pdl": 3969.1,
+      "swing_high": 4012.2,
+      "swing_low": 4002.31,
+      "BSL": [
+        4065.25,
+        4022.1549999999997,
+        4013.883333333333,
+        4012.2
+      ],
+      "SSL": [
+        3969.1,
+        4002.31,
+        4007.02
+      ]
+    },
+    "4_sweep": {
+      "side": "SSL",
+      "level": 4007.02,
+      "extreme": 4005.99,
+      "quality": 0.4638150038755486,
+      "supports": "BUY",
+      "bar_iloc_from_end": 3
+    },
+    "5_zone_touch": null,
+    "6_confirmation": {},
+    "7_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "zone_type": "NONE",
+  "zone": [
+    0.0,
+    0.0
+  ],
+  "liquidity_context": "NONE",
+  "swept_level": 0.0,
+  "htf_bias": "BULLISH",
+  "confidence": 30.0,
+  "reasoning": "Price not at fresh supply/demand with SMC bias. Wait for zone + liquidity confluence. Nearest demand [4005.75-4008.92] fresh=True. Nearest supply [4013.29-4015.84] fresh=True.",
+  "source": "gold_smc_sd_liquidity",
+  "video": "https://www.youtube.com/shorts/7HD5ZG2MmeQ",
+  "analysis_time_utc": "2026-07-17 21:05 UTC",
+  "symbol": "XAUUSD"
+}

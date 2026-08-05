@@ -1,0 +1,82 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "0_a_plus": {
+      "require_retest": true,
+      "min_conf": 80.0,
+      "no_trailing_sl": true,
+      "min_touches": 3,
+      "min_span": 36
+    },
+    "1_timeframe": "H1",
+    "2_trendlines": [
+      {
+        "type": "DESCENDING",
+        "touches": 9,
+        "span_bars": 223,
+        "y_at_end": 3994.73,
+        "slope": -0.850381
+      },
+      {
+        "type": "DESCENDING",
+        "touches": 9,
+        "span_bars": 223,
+        "y_at_end": 3994.98,
+        "slope": -0.849318
+      },
+      {
+        "type": "DESCENDING",
+        "touches": 9,
+        "span_bars": 223,
+        "y_at_end": 3996.14,
+        "slope": -0.844395
+      },
+      {
+        "type": "DESCENDING",
+        "touches": 9,
+        "span_bars": 223,
+        "y_at_end": 3995.11,
+        "slope": -0.835862
+      },
+      {
+        "type": "DESCENDING",
+        "touches": 9,
+        "span_bars": 223,
+        "y_at_end": 3995.2,
+        "slope": -0.835446
+      }
+    ],
+    "3_selected_tl": {
+      "type": "DESCENDING",
+      "touches": 9,
+      "span_bars": 223,
+      "y_now": 3994.73
+    },
+    "4_break": {
+      "direction": "BUY",
+      "bar_i": 294,
+      "close": 4001.1,
+      "line_y": 3998.982,
+      "type": "BREAK_ABOVE_DESC_TL"
+    },
+    "5_retest": null,
+    "6_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "trendline_type": "NONE",
+  "touches": 0,
+  "break_price": 0.0,
+  "retest": false,
+  "confidence": 30.0,
+  "reasoning": "A+ wait: DESCENDING TL (9 touches) broken but no fresh retest. No chase. Line\u22483994.73.",
+  "source": "gold_h1_trendline_break_retest",
+  "video": "https://www.youtube.com/shorts/npyrt3DsuvQ",
+  "analysis_time_utc": "2026-07-18 01:24 UTC",
+  "symbol": "XAUUSD"
+}

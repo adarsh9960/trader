@@ -1,0 +1,161 @@
+{
+  "mode": "FULL_TP_ONLY_WIN_ACCOUNTING",
+  "win_definition": "WIN = full TP only; LOSS = SL / EOD / any non-TP",
+  "trailing_sl": false,
+  "min_rr": 1.0,
+  "symbol": "XAUUSD",
+  "days": 180,
+  "period_start": "2026-01-19 01:00:00+00:00",
+  "period_end": "2026-07-17 22:55:00+00:00",
+  "bars_m5": 34422,
+  "initial_balance": 50.0,
+  "final_balance": 135.44,
+  "account_pnl": 85.44,
+  "account_pnl_pct": 170.88,
+  "total_trades": 10,
+  "full_tp_wins": 9,
+  "losses_non_tp": 1,
+  "win_rate_full_tp": 90.0,
+  "sl_count": 1,
+  "tp_count": 9,
+  "eod_count": 0,
+  "trail_count": 0,
+  "tp_profit": 92.6,
+  "sl_and_other_loss": 7.16,
+  "max_dd_pct": 22.01,
+  "max_dd_usd": 12.42,
+  "max_consecutive_losses": 1,
+  "profit_factor_account": 12.93,
+  "by_direction": {
+    "BUY": {
+      "trades": 7,
+      "full_tp": 7,
+      "sl": 0,
+      "tp_win_rate": 100.0,
+      "pnl": 74.86
+    },
+    "SELL": {
+      "trades": 3,
+      "full_tp": 2,
+      "sl": 1,
+      "tp_win_rate": 66.7,
+      "pnl": 10.58
+    }
+  },
+  "winning_trades_full_tp": [
+    {
+      "ticket": 10001,
+      "time": "2026-03-05 17:25:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 5086.52,
+      "sl": 5070.15,
+      "tp": 5102.89,
+      "exit": 5102.89,
+      "net": 16.33
+    },
+    {
+      "ticket": 10002,
+      "time": "2026-03-17 07:15:00+00:00",
+      "direction": "SELL",
+      "boundary": "PDH",
+      "entry": 5037.62,
+      "sl": 5045.0,
+      "tp": 5030.24,
+      "exit": 5030.24,
+      "net": 7.34
+    },
+    {
+      "ticket": 10003,
+      "time": "2026-04-02 17:30:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 4669.91,
+      "sl": 4657.43,
+      "tp": 4682.39,
+      "exit": 4682.39,
+      "net": 12.44
+    },
+    {
+      "ticket": 10004,
+      "time": "2026-04-21 18:05:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 4740.55,
+      "sl": 4726.62,
+      "tp": 4754.48,
+      "exit": 4754.48,
+      "net": 13.89
+    },
+    {
+      "ticket": 10005,
+      "time": "2026-06-03 10:00:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 4465.19,
+      "sl": 4459.34,
+      "tp": 4471.04,
+      "exit": 4471.04,
+      "net": 5.81
+    },
+    {
+      "ticket": 10007,
+      "time": "2026-06-18 19:55:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 4219.49,
+      "sl": 4213.41,
+      "tp": 4225.57,
+      "exit": 4225.57,
+      "net": 6.04
+    },
+    {
+      "ticket": 10008,
+      "time": "2026-06-23 19:15:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 4137.77,
+      "sl": 4132.48,
+      "tp": 4143.06,
+      "exit": 4143.06,
+      "net": 5.25
+    },
+    {
+      "ticket": 10009,
+      "time": "2026-07-09 17:05:00+00:00",
+      "direction": "SELL",
+      "boundary": "PDH",
+      "entry": 4126.26,
+      "sl": 4136.7,
+      "tp": 4115.82,
+      "exit": 4115.82,
+      "net": 10.4
+    },
+    {
+      "ticket": 10010,
+      "time": "2026-07-17 16:00:00+00:00",
+      "direction": "BUY",
+      "boundary": "PDL",
+      "entry": 3973.92,
+      "sl": 3958.78,
+      "tp": 3989.06,
+      "exit": 3989.06,
+      "net": 15.1
+    }
+  ],
+  "losing_trades_sl_or_other": [
+    {
+      "ticket": 10006,
+      "time": "2026-06-12 11:55:00+00:00",
+      "direction": "SELL",
+      "boundary": "PDH",
+      "entry": 4219.64,
+      "sl": 4226.76,
+      "tp": 4212.52,
+      "exit": 4226.76,
+      "reason": "SL",
+      "net": -7.16
+    }
+  ],
+  "generated_at": "2026-07-18T22:16:55.014548+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_timeframe": "M15",
+    "2_m15_structure": "BULLISH",
+    "3_h1_bias": "BULLISH",
+    "4_choch": {
+      "type": "CHoCH_UP",
+      "direction": "BUY",
+      "level": 4004.22,
+      "extreme": 3992.04,
+      "bar_i": 35,
+      "time": "2026-07-17 18:00:00",
+      "strength": 0.7434737680752976
+    },
+    "5_poi": {
+      "type": "BULLISH_FVG",
+      "low": 4006.68,
+      "high": 4009.28
+    },
+    "6_pullback_state": {
+      "status": "WAIT_PULLBACK",
+      "distance_atr": 1.09,
+      "in_zone": false
+    },
+    "7_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "choch_type": "NONE",
+  "choch_level": 0.0,
+  "choch_extreme": 0.0,
+  "poi_type": "NONE",
+  "poi_zone": [
+    0.0,
+    0.0
+  ],
+  "m15_structure": "BULLISH",
+  "h1_bias": "BULLISH",
+  "confidence": 30.0,
+  "reasoning": "CHoCH_UP at 4004.22 confirmed. Wait for pullback into BULLISH_FVG [4006.68-4009.28] (price 4015.15 too far).",
+  "source": "gold_15m_choch_entry",
+  "video": "https://www.youtube.com/shorts/sK-_6uIGMck",
+  "analysis_time_utc": "2026-07-17 21:12 UTC",
+  "symbol": "XAUUSD"
+}

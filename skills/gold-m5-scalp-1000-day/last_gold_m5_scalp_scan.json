@@ -1,0 +1,35 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_timeframe": "M5",
+    "2_session": "OFF_SESSION",
+    "3_emas": {
+      "ema9": 4010.55,
+      "ema21": 4009.9,
+      "ema50": 4009.12,
+      "price": 4015.15
+    },
+    "4_macd_hist": 1.0145,
+    "5_rsi": 64.0,
+    "6_atr": 3.172,
+    "7_trigger": null,
+    "8_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "session": "OFF_SESSION",
+  "ema_stack": "MIXED",
+  "rsi": 64.0,
+  "macd_hist": 1.0145,
+  "confidence": 30.0,
+  "reasoning": "Off-session (OFF_SESSION). Gold scalp only London/NY (UTC). Wait for liquid hours.",
+  "source": "gold_m5_scalp_1000_day",
+  "video": "https://www.youtube.com/shorts/SAp50jYpzg8",
+  "analysis_time_utc": "2026-07-17 21:24 UTC",
+  "symbol": "XAUUSD"
+}

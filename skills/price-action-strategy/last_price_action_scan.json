@@ -1,0 +1,41 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "0_rules": {
+      "books": "FullCourse + PA_PDF + DrWealth + Brooks + FrankMiller",
+      "min_conf": 85.0,
+      "min_rr": 2.0,
+      "max_trades_day": 2,
+      "killzone": "07-20 UTC",
+      "no_setup_no_trade": true
+    },
+    "1_session": {
+      "ok": false,
+      "time": "2026-07-17 22:55:00+00:00"
+    },
+    "2_htf_bias": {},
+    "3_zones": [],
+    "4_setup": null,
+    "5_candle": null,
+    "6_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "setup_model": "NONE",
+  "zone_type": "NONE",
+  "zone_low": 0.0,
+  "zone_high": 0.0,
+  "h1_bias": "NONE",
+  "candle_pattern": "NONE",
+  "confidence": 30.0,
+  "reasoning": "Outside killzone (22:55 UTC). PA skill only 07\u201320 UTC.",
+  "source": "price_action_strategy",
+  "books": "FullCourse+PA_PDF+DrWealth+AlBrooks+FrankMiller_SD",
+  "analysis_time_utc": "2026-07-19 11:47 UTC",
+  "symbol": "XAUUSD"
+}

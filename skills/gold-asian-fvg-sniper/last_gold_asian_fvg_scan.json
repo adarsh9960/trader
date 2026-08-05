@@ -1,0 +1,51 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_session": "OUTSIDE_ASIA",
+    "2_asian_range": {
+      "day": "2026-07-17",
+      "high": 4008.57,
+      "low": 3970.55,
+      "bars": 72,
+      "height": 38.02
+    },
+    "3_sweep": {
+      "side": "BSL",
+      "level": 4008.57,
+      "extreme": 4011.45,
+      "supports": "SELL",
+      "bars_ago": 11
+    },
+    "4_fvg": {
+      "type": "BULLISH_FVG",
+      "low": 4011.29,
+      "high": 4014.58,
+      "mid_50": 4012.93,
+      "bars_ago": 0
+    },
+    "5_sniper": null,
+    "6_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "asian_high": 4008.57,
+  "asian_low": 3970.55,
+  "fvg_type": "NONE",
+  "fvg_zone": [
+    0.0,
+    0.0
+  ],
+  "sniper_price": 0.0,
+  "sweep_level": 0.0,
+  "confidence": 30.0,
+  "reasoning": "Outside Asian session now. FVG BULLISH_FVG ready \u2014 re-check during Asia or use --allow-outside-asia. Zone [4011.29-4014.58].",
+  "source": "gold_asian_fvg_sniper",
+  "video": "https://www.youtube.com/shorts/q0oAAQLATNg",
+  "analysis_time_utc": "2026-07-17 21:25 UTC",
+  "symbol": "XAUUSD"
+}

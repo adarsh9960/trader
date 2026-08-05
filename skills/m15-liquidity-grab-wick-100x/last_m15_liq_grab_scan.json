@@ -1,0 +1,43 @@
+{
+  "decision": "HOLD",
+  "valid": false,
+  "step_status": {
+    "1_timeframe": "M15",
+    "1b_session": "LONDON_NY_ONLY",
+    "2_liquidity_levels": {
+      "BSL": [
+        4023.72,
+        4016.14,
+        4004.22,
+        4003.4,
+        4003.36
+      ],
+      "SSL": [
+        3959.56,
+        3970.55,
+        3975.2,
+        3978.99,
+        3987.8
+      ]
+    },
+    "3_wick_grab": null,
+    "4_body_rule": "Body must NOT close beyond level (wick-only grab)",
+    "5_confirmation": null,
+    "6_risk": null
+  },
+  "entry": 4015.15,
+  "stop_loss": 0.0,
+  "take_profit_1": 0.0,
+  "take_profit_2": 0.0,
+  "risk_reward": 0.0,
+  "direction": "NONE",
+  "grab_side": "NONE",
+  "level": 0.0,
+  "wick_extreme": 0.0,
+  "confidence": 30.0,
+  "reasoning": "OFF_SESSION hour=22 UTC. m15_liq_grab only London/NY (07:00\u201321:00 UTC) for higher ROI.",
+  "source": "m15_liquidity_grab_wick_100x",
+  "video": "https://www.youtube.com/shorts/ud3rlnV17BA",
+  "analysis_time_utc": "2026-07-18 22:46 UTC",
+  "symbol": "XAUUSD"
+}
